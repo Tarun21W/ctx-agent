@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "A coding-agent-tuned, OpenAI-compatible proxy that cuts input tokens and routes by difficulty."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
 dependencies = [
     "fastapi>=0.110",
     "uvicorn[standard]>=0.29",
@@ -23,7 +23,8 @@ dev = ["pytest>=8.0"]
 ctxcut = "ctxcut.cli:cli"
 
 [tool.setuptools]
-package-dir = { "" = "src" }
+package-dir = { "" = "." }
 
 [tool.setuptools.packages.find]
-where = ["src"]
+where = ["."]
+include = ["ctxcut*"]
